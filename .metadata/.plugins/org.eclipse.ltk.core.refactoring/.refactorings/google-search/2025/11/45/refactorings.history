@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;google-search/src/test/java/steps/GoogleSteps&apos; to &apos;GoogleSteps.java&apos;" description="Rename resource &apos;GoogleSteps&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/test/java/steps/GoogleSteps" name="GoogleSteps.java" stamp="1762499707696" updateReferences="true"/>
+</session>
